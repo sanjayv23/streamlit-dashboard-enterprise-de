@@ -1,0 +1,15 @@
+source_name,reject_reason,count
+orders,NULL CustomerID,18420
+orders,Quantity must be > 0,15310
+orders,OrderDate out of range,12980
+orders,"UnitPrice out of range [0,100000]",11205
+orders,NULL ProductID,9876
+orders,StoreCode invalid StoreCode format,4350
+products,NULL ProductName,2340
+products,CostPrice must be > 0,1980
+products,Brand contains invalid characters,1560
+products,Category out of range,989
+customers,Email invalid email format,2410
+customers,Phone invalid phone — needs 10+ digits,1875
+customers,State must contain only alphabets,980
+customers,NULL LastUpdated,699

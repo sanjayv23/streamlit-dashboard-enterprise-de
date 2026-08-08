@@ -1,0 +1,351 @@
+reject_id,source_name,pipeline_run_id,rejected_at,reject_reason,reason_total_count
+1,orders,adf_run_20260609_020000,2026-06-09 02:06:00,NULL CustomerID,18420
+2,orders,adf_run_20260609_020000,2026-06-09 02:22:00,NULL CustomerID,18420
+3,orders,adf_run_20260609_020000,2026-06-09 02:20:00,NULL CustomerID,18420
+4,orders,adf_run_20260609_020000,2026-06-09 02:22:00,NULL CustomerID,18420
+5,orders,adf_run_20260609_020000,2026-06-09 02:17:00,NULL CustomerID,18420
+6,orders,adf_run_20260609_020000,2026-06-09 02:13:00,NULL CustomerID,18420
+7,orders,adf_run_20260609_020000,2026-06-09 02:07:00,NULL CustomerID,18420
+8,orders,adf_run_20260609_020000,2026-06-09 02:14:00,NULL CustomerID,18420
+9,orders,adf_run_20260609_020000,2026-06-09 02:18:00,NULL CustomerID,18420
+10,orders,adf_run_20260609_020000,2026-06-09 02:08:00,NULL CustomerID,18420
+11,orders,adf_run_20260609_020000,2026-06-09 02:25:00,NULL CustomerID,18420
+12,orders,adf_run_20260609_020000,2026-06-09 02:27:00,NULL CustomerID,18420
+13,orders,adf_run_20260609_020000,2026-06-09 02:00:00,NULL CustomerID,18420
+14,orders,adf_run_20260609_020000,2026-06-09 02:24:00,NULL CustomerID,18420
+15,orders,adf_run_20260609_020000,2026-06-09 02:25:00,NULL CustomerID,18420
+16,orders,adf_run_20260609_020000,2026-06-09 02:05:00,NULL CustomerID,18420
+17,orders,adf_run_20260609_020000,2026-06-09 02:22:00,NULL CustomerID,18420
+18,orders,adf_run_20260609_020000,2026-06-09 02:13:00,NULL CustomerID,18420
+19,orders,adf_run_20260609_020000,2026-06-09 02:10:00,NULL CustomerID,18420
+20,orders,adf_run_20260609_020000,2026-06-09 02:08:00,NULL CustomerID,18420
+21,orders,adf_run_20260609_020000,2026-06-09 02:04:00,NULL CustomerID,18420
+22,orders,adf_run_20260609_020000,2026-06-09 02:06:00,NULL CustomerID,18420
+23,orders,adf_run_20260609_020000,2026-06-09 02:30:00,NULL CustomerID,18420
+24,orders,adf_run_20260609_020000,2026-06-09 02:24:00,NULL CustomerID,18420
+25,orders,adf_run_20260609_020000,2026-06-09 02:10:00,NULL CustomerID,18420
+26,orders,adf_run_20260609_020000,2026-06-09 02:03:00,Quantity must be > 0,15310
+27,orders,adf_run_20260609_020000,2026-06-09 02:02:00,Quantity must be > 0,15310
+28,orders,adf_run_20260609_020000,2026-06-09 02:12:00,Quantity must be > 0,15310
+29,orders,adf_run_20260609_020000,2026-06-09 02:03:00,Quantity must be > 0,15310
+30,orders,adf_run_20260609_020000,2026-06-09 02:11:00,Quantity must be > 0,15310
+31,orders,adf_run_20260609_020000,2026-06-09 02:27:00,Quantity must be > 0,15310
+32,orders,adf_run_20260609_020000,2026-06-09 02:11:00,Quantity must be > 0,15310
+33,orders,adf_run_20260609_020000,2026-06-09 02:19:00,Quantity must be > 0,15310
+34,orders,adf_run_20260609_020000,2026-06-09 02:08:00,Quantity must be > 0,15310
+35,orders,adf_run_20260609_020000,2026-06-09 02:25:00,Quantity must be > 0,15310
+36,orders,adf_run_20260609_020000,2026-06-09 02:01:00,Quantity must be > 0,15310
+37,orders,adf_run_20260609_020000,2026-06-09 02:23:00,Quantity must be > 0,15310
+38,orders,adf_run_20260609_020000,2026-06-09 02:14:00,Quantity must be > 0,15310
+39,orders,adf_run_20260609_020000,2026-06-09 02:17:00,Quantity must be > 0,15310
+40,orders,adf_run_20260609_020000,2026-06-09 02:03:00,Quantity must be > 0,15310
+41,orders,adf_run_20260609_020000,2026-06-09 02:29:00,Quantity must be > 0,15310
+42,orders,adf_run_20260609_020000,2026-06-09 02:12:00,Quantity must be > 0,15310
+43,orders,adf_run_20260609_020000,2026-06-09 02:02:00,Quantity must be > 0,15310
+44,orders,adf_run_20260609_020000,2026-06-09 02:17:00,Quantity must be > 0,15310
+45,orders,adf_run_20260609_020000,2026-06-09 02:09:00,Quantity must be > 0,15310
+46,orders,adf_run_20260609_020000,2026-06-09 02:26:00,Quantity must be > 0,15310
+47,orders,adf_run_20260609_020000,2026-06-09 02:20:00,Quantity must be > 0,15310
+48,orders,adf_run_20260609_020000,2026-06-09 02:19:00,Quantity must be > 0,15310
+49,orders,adf_run_20260609_020000,2026-06-09 02:28:00,Quantity must be > 0,15310
+50,orders,adf_run_20260609_020000,2026-06-09 02:27:00,Quantity must be > 0,15310
+51,orders,adf_run_20260609_020000,2026-06-09 02:11:00,OrderDate out of range,12980
+52,orders,adf_run_20260609_020000,2026-06-09 02:18:00,OrderDate out of range,12980
+53,orders,adf_run_20260609_020000,2026-06-09 02:06:00,OrderDate out of range,12980
+54,orders,adf_run_20260609_020000,2026-06-09 02:22:00,OrderDate out of range,12980
+55,orders,adf_run_20260609_020000,2026-06-09 02:02:00,OrderDate out of range,12980
+56,orders,adf_run_20260609_020000,2026-06-09 02:01:00,OrderDate out of range,12980
+57,orders,adf_run_20260609_020000,2026-06-09 02:21:00,OrderDate out of range,12980
+58,orders,adf_run_20260609_020000,2026-06-09 02:07:00,OrderDate out of range,12980
+59,orders,adf_run_20260609_020000,2026-06-09 02:24:00,OrderDate out of range,12980
+60,orders,adf_run_20260609_020000,2026-06-09 02:09:00,OrderDate out of range,12980
+61,orders,adf_run_20260609_020000,2026-06-09 02:02:00,OrderDate out of range,12980
+62,orders,adf_run_20260609_020000,2026-06-09 02:27:00,OrderDate out of range,12980
+63,orders,adf_run_20260609_020000,2026-06-09 02:07:00,OrderDate out of range,12980
+64,orders,adf_run_20260609_020000,2026-06-09 02:27:00,OrderDate out of range,12980
+65,orders,adf_run_20260609_020000,2026-06-09 02:03:00,OrderDate out of range,12980
+66,orders,adf_run_20260609_020000,2026-06-09 02:12:00,OrderDate out of range,12980
+67,orders,adf_run_20260609_020000,2026-06-09 02:08:00,OrderDate out of range,12980
+68,orders,adf_run_20260609_020000,2026-06-09 02:14:00,OrderDate out of range,12980
+69,orders,adf_run_20260609_020000,2026-06-09 02:20:00,OrderDate out of range,12980
+70,orders,adf_run_20260609_020000,2026-06-09 02:26:00,OrderDate out of range,12980
+71,orders,adf_run_20260609_020000,2026-06-09 02:11:00,OrderDate out of range,12980
+72,orders,adf_run_20260609_020000,2026-06-09 02:05:00,OrderDate out of range,12980
+73,orders,adf_run_20260609_020000,2026-06-09 02:11:00,OrderDate out of range,12980
+74,orders,adf_run_20260609_020000,2026-06-09 02:11:00,OrderDate out of range,12980
+75,orders,adf_run_20260609_020000,2026-06-09 02:06:00,OrderDate out of range,12980
+76,orders,adf_run_20260609_020000,2026-06-09 02:21:00,"UnitPrice out of range [0,100000]",11205
+77,orders,adf_run_20260609_020000,2026-06-09 02:08:00,"UnitPrice out of range [0,100000]",11205
+78,orders,adf_run_20260609_020000,2026-06-09 02:22:00,"UnitPrice out of range [0,100000]",11205
+79,orders,adf_run_20260609_020000,2026-06-09 02:29:00,"UnitPrice out of range [0,100000]",11205
+80,orders,adf_run_20260609_020000,2026-06-09 02:21:00,"UnitPrice out of range [0,100000]",11205
+81,orders,adf_run_20260609_020000,2026-06-09 02:20:00,"UnitPrice out of range [0,100000]",11205
+82,orders,adf_run_20260609_020000,2026-06-09 02:02:00,"UnitPrice out of range [0,100000]",11205
+83,orders,adf_run_20260609_020000,2026-06-09 02:19:00,"UnitPrice out of range [0,100000]",11205
+84,orders,adf_run_20260609_020000,2026-06-09 02:20:00,"UnitPrice out of range [0,100000]",11205
+85,orders,adf_run_20260609_020000,2026-06-09 02:05:00,"UnitPrice out of range [0,100000]",11205
+86,orders,adf_run_20260609_020000,2026-06-09 02:17:00,"UnitPrice out of range [0,100000]",11205
+87,orders,adf_run_20260609_020000,2026-06-09 02:23:00,"UnitPrice out of range [0,100000]",11205
+88,orders,adf_run_20260609_020000,2026-06-09 02:07:00,"UnitPrice out of range [0,100000]",11205
+89,orders,adf_run_20260609_020000,2026-06-09 02:05:00,"UnitPrice out of range [0,100000]",11205
+90,orders,adf_run_20260609_020000,2026-06-09 02:14:00,"UnitPrice out of range [0,100000]",11205
+91,orders,adf_run_20260609_020000,2026-06-09 02:12:00,"UnitPrice out of range [0,100000]",11205
+92,orders,adf_run_20260609_020000,2026-06-09 02:08:00,"UnitPrice out of range [0,100000]",11205
+93,orders,adf_run_20260609_020000,2026-06-09 02:29:00,"UnitPrice out of range [0,100000]",11205
+94,orders,adf_run_20260609_020000,2026-06-09 02:20:00,"UnitPrice out of range [0,100000]",11205
+95,orders,adf_run_20260609_020000,2026-06-09 02:22:00,"UnitPrice out of range [0,100000]",11205
+96,orders,adf_run_20260609_020000,2026-06-09 02:17:00,"UnitPrice out of range [0,100000]",11205
+97,orders,adf_run_20260609_020000,2026-06-09 02:07:00,"UnitPrice out of range [0,100000]",11205
+98,orders,adf_run_20260609_020000,2026-06-09 02:21:00,"UnitPrice out of range [0,100000]",11205
+99,orders,adf_run_20260609_020000,2026-06-09 02:10:00,"UnitPrice out of range [0,100000]",11205
+100,orders,adf_run_20260609_020000,2026-06-09 02:26:00,"UnitPrice out of range [0,100000]",11205
+101,orders,adf_run_20260609_020000,2026-06-09 02:24:00,NULL ProductID,9876
+102,orders,adf_run_20260609_020000,2026-06-09 02:24:00,NULL ProductID,9876
+103,orders,adf_run_20260609_020000,2026-06-09 02:01:00,NULL ProductID,9876
+104,orders,adf_run_20260609_020000,2026-06-09 02:07:00,NULL ProductID,9876
+105,orders,adf_run_20260609_020000,2026-06-09 02:26:00,NULL ProductID,9876
+106,orders,adf_run_20260609_020000,2026-06-09 02:01:00,NULL ProductID,9876
+107,orders,adf_run_20260609_020000,2026-06-09 02:25:00,NULL ProductID,9876
+108,orders,adf_run_20260609_020000,2026-06-09 02:10:00,NULL ProductID,9876
+109,orders,adf_run_20260609_020000,2026-06-09 02:12:00,NULL ProductID,9876
+110,orders,adf_run_20260609_020000,2026-06-09 02:08:00,NULL ProductID,9876
+111,orders,adf_run_20260609_020000,2026-06-09 02:02:00,NULL ProductID,9876
+112,orders,adf_run_20260609_020000,2026-06-09 02:06:00,NULL ProductID,9876
+113,orders,adf_run_20260609_020000,2026-06-09 02:29:00,NULL ProductID,9876
+114,orders,adf_run_20260609_020000,2026-06-09 02:30:00,NULL ProductID,9876
+115,orders,adf_run_20260609_020000,2026-06-09 02:18:00,NULL ProductID,9876
+116,orders,adf_run_20260609_020000,2026-06-09 02:28:00,NULL ProductID,9876
+117,orders,adf_run_20260609_020000,2026-06-09 02:22:00,NULL ProductID,9876
+118,orders,adf_run_20260609_020000,2026-06-09 02:10:00,NULL ProductID,9876
+119,orders,adf_run_20260609_020000,2026-06-09 02:06:00,NULL ProductID,9876
+120,orders,adf_run_20260609_020000,2026-06-09 02:20:00,NULL ProductID,9876
+121,orders,adf_run_20260609_020000,2026-06-09 02:15:00,NULL ProductID,9876
+122,orders,adf_run_20260609_020000,2026-06-09 02:12:00,NULL ProductID,9876
+123,orders,adf_run_20260609_020000,2026-06-09 02:28:00,NULL ProductID,9876
+124,orders,adf_run_20260609_020000,2026-06-09 02:29:00,NULL ProductID,9876
+125,orders,adf_run_20260609_020000,2026-06-09 02:20:00,NULL ProductID,9876
+126,orders,adf_run_20260609_020000,2026-06-09 02:14:00,StoreCode invalid StoreCode format,4350
+127,orders,adf_run_20260609_020000,2026-06-09 02:04:00,StoreCode invalid StoreCode format,4350
+128,orders,adf_run_20260609_020000,2026-06-09 02:08:00,StoreCode invalid StoreCode format,4350
+129,orders,adf_run_20260609_020000,2026-06-09 02:04:00,StoreCode invalid StoreCode format,4350
+130,orders,adf_run_20260609_020000,2026-06-09 02:07:00,StoreCode invalid StoreCode format,4350
+131,orders,adf_run_20260609_020000,2026-06-09 02:23:00,StoreCode invalid StoreCode format,4350
+132,orders,adf_run_20260609_020000,2026-06-09 02:17:00,StoreCode invalid StoreCode format,4350
+133,orders,adf_run_20260609_020000,2026-06-09 02:17:00,StoreCode invalid StoreCode format,4350
+134,orders,adf_run_20260609_020000,2026-06-09 02:08:00,StoreCode invalid StoreCode format,4350
+135,orders,adf_run_20260609_020000,2026-06-09 02:23:00,StoreCode invalid StoreCode format,4350
+136,orders,adf_run_20260609_020000,2026-06-09 02:18:00,StoreCode invalid StoreCode format,4350
+137,orders,adf_run_20260609_020000,2026-06-09 02:13:00,StoreCode invalid StoreCode format,4350
+138,orders,adf_run_20260609_020000,2026-06-09 02:28:00,StoreCode invalid StoreCode format,4350
+139,orders,adf_run_20260609_020000,2026-06-09 02:18:00,StoreCode invalid StoreCode format,4350
+140,orders,adf_run_20260609_020000,2026-06-09 02:12:00,StoreCode invalid StoreCode format,4350
+141,orders,adf_run_20260609_020000,2026-06-09 02:11:00,StoreCode invalid StoreCode format,4350
+142,orders,adf_run_20260609_020000,2026-06-09 02:07:00,StoreCode invalid StoreCode format,4350
+143,orders,adf_run_20260609_020000,2026-06-09 02:04:00,StoreCode invalid StoreCode format,4350
+144,orders,adf_run_20260609_020000,2026-06-09 02:16:00,StoreCode invalid StoreCode format,4350
+145,orders,adf_run_20260609_020000,2026-06-09 02:15:00,StoreCode invalid StoreCode format,4350
+146,orders,adf_run_20260609_020000,2026-06-09 02:02:00,StoreCode invalid StoreCode format,4350
+147,orders,adf_run_20260609_020000,2026-06-09 02:24:00,StoreCode invalid StoreCode format,4350
+148,orders,adf_run_20260609_020000,2026-06-09 02:01:00,StoreCode invalid StoreCode format,4350
+149,orders,adf_run_20260609_020000,2026-06-09 02:27:00,StoreCode invalid StoreCode format,4350
+150,orders,adf_run_20260609_020000,2026-06-09 02:03:00,StoreCode invalid StoreCode format,4350
+151,products,adf_run_20260609_020000,2026-06-09 02:04:00,NULL ProductName,2340
+152,products,adf_run_20260609_020000,2026-06-09 02:20:00,NULL ProductName,2340
+153,products,adf_run_20260609_020000,2026-06-09 02:05:00,NULL ProductName,2340
+154,products,adf_run_20260609_020000,2026-06-09 02:25:00,NULL ProductName,2340
+155,products,adf_run_20260609_020000,2026-06-09 02:21:00,NULL ProductName,2340
+156,products,adf_run_20260609_020000,2026-06-09 02:13:00,NULL ProductName,2340
+157,products,adf_run_20260609_020000,2026-06-09 02:19:00,NULL ProductName,2340
+158,products,adf_run_20260609_020000,2026-06-09 02:02:00,NULL ProductName,2340
+159,products,adf_run_20260609_020000,2026-06-09 02:12:00,NULL ProductName,2340
+160,products,adf_run_20260609_020000,2026-06-09 02:12:00,NULL ProductName,2340
+161,products,adf_run_20260609_020000,2026-06-09 02:19:00,NULL ProductName,2340
+162,products,adf_run_20260609_020000,2026-06-09 02:14:00,NULL ProductName,2340
+163,products,adf_run_20260609_020000,2026-06-09 02:16:00,NULL ProductName,2340
+164,products,adf_run_20260609_020000,2026-06-09 02:08:00,NULL ProductName,2340
+165,products,adf_run_20260609_020000,2026-06-09 02:17:00,NULL ProductName,2340
+166,products,adf_run_20260609_020000,2026-06-09 02:27:00,NULL ProductName,2340
+167,products,adf_run_20260609_020000,2026-06-09 02:30:00,NULL ProductName,2340
+168,products,adf_run_20260609_020000,2026-06-09 02:00:00,NULL ProductName,2340
+169,products,adf_run_20260609_020000,2026-06-09 02:21:00,NULL ProductName,2340
+170,products,adf_run_20260609_020000,2026-06-09 02:23:00,NULL ProductName,2340
+171,products,adf_run_20260609_020000,2026-06-09 02:03:00,NULL ProductName,2340
+172,products,adf_run_20260609_020000,2026-06-09 02:21:00,NULL ProductName,2340
+173,products,adf_run_20260609_020000,2026-06-09 02:28:00,NULL ProductName,2340
+174,products,adf_run_20260609_020000,2026-06-09 02:17:00,NULL ProductName,2340
+175,products,adf_run_20260609_020000,2026-06-09 02:24:00,NULL ProductName,2340
+176,products,adf_run_20260609_020000,2026-06-09 02:08:00,CostPrice must be > 0,1980
+177,products,adf_run_20260609_020000,2026-06-09 02:24:00,CostPrice must be > 0,1980
+178,products,adf_run_20260609_020000,2026-06-09 02:20:00,CostPrice must be > 0,1980
+179,products,adf_run_20260609_020000,2026-06-09 02:10:00,CostPrice must be > 0,1980
+180,products,adf_run_20260609_020000,2026-06-09 02:03:00,CostPrice must be > 0,1980
+181,products,adf_run_20260609_020000,2026-06-09 02:09:00,CostPrice must be > 0,1980
+182,products,adf_run_20260609_020000,2026-06-09 02:13:00,CostPrice must be > 0,1980
+183,products,adf_run_20260609_020000,2026-06-09 02:05:00,CostPrice must be > 0,1980
+184,products,adf_run_20260609_020000,2026-06-09 02:14:00,CostPrice must be > 0,1980
+185,products,adf_run_20260609_020000,2026-06-09 02:00:00,CostPrice must be > 0,1980
+186,products,adf_run_20260609_020000,2026-06-09 02:30:00,CostPrice must be > 0,1980
+187,products,adf_run_20260609_020000,2026-06-09 02:23:00,CostPrice must be > 0,1980
+188,products,adf_run_20260609_020000,2026-06-09 02:28:00,CostPrice must be > 0,1980
+189,products,adf_run_20260609_020000,2026-06-09 02:23:00,CostPrice must be > 0,1980
+190,products,adf_run_20260609_020000,2026-06-09 02:08:00,CostPrice must be > 0,1980
+191,products,adf_run_20260609_020000,2026-06-09 02:16:00,CostPrice must be > 0,1980
+192,products,adf_run_20260609_020000,2026-06-09 02:24:00,CostPrice must be > 0,1980
+193,products,adf_run_20260609_020000,2026-06-09 02:05:00,CostPrice must be > 0,1980
+194,products,adf_run_20260609_020000,2026-06-09 02:16:00,CostPrice must be > 0,1980
+195,products,adf_run_20260609_020000,2026-06-09 02:29:00,CostPrice must be > 0,1980
+196,products,adf_run_20260609_020000,2026-06-09 02:03:00,CostPrice must be > 0,1980
+197,products,adf_run_20260609_020000,2026-06-09 02:27:00,CostPrice must be > 0,1980
+198,products,adf_run_20260609_020000,2026-06-09 02:20:00,CostPrice must be > 0,1980
+199,products,adf_run_20260609_020000,2026-06-09 02:09:00,CostPrice must be > 0,1980
+200,products,adf_run_20260609_020000,2026-06-09 02:26:00,CostPrice must be > 0,1980
+201,products,adf_run_20260609_020000,2026-06-09 02:20:00,Brand contains invalid characters,1560
+202,products,adf_run_20260609_020000,2026-06-09 02:16:00,Brand contains invalid characters,1560
+203,products,adf_run_20260609_020000,2026-06-09 02:19:00,Brand contains invalid characters,1560
+204,products,adf_run_20260609_020000,2026-06-09 02:06:00,Brand contains invalid characters,1560
+205,products,adf_run_20260609_020000,2026-06-09 02:04:00,Brand contains invalid characters,1560
+206,products,adf_run_20260609_020000,2026-06-09 02:11:00,Brand contains invalid characters,1560
+207,products,adf_run_20260609_020000,2026-06-09 02:24:00,Brand contains invalid characters,1560
+208,products,adf_run_20260609_020000,2026-06-09 02:05:00,Brand contains invalid characters,1560
+209,products,adf_run_20260609_020000,2026-06-09 02:17:00,Brand contains invalid characters,1560
+210,products,adf_run_20260609_020000,2026-06-09 02:30:00,Brand contains invalid characters,1560
+211,products,adf_run_20260609_020000,2026-06-09 02:24:00,Brand contains invalid characters,1560
+212,products,adf_run_20260609_020000,2026-06-09 02:29:00,Brand contains invalid characters,1560
+213,products,adf_run_20260609_020000,2026-06-09 02:16:00,Brand contains invalid characters,1560
+214,products,adf_run_20260609_020000,2026-06-09 02:29:00,Brand contains invalid characters,1560
+215,products,adf_run_20260609_020000,2026-06-09 02:00:00,Brand contains invalid characters,1560
+216,products,adf_run_20260609_020000,2026-06-09 02:19:00,Brand contains invalid characters,1560
+217,products,adf_run_20260609_020000,2026-06-09 02:10:00,Brand contains invalid characters,1560
+218,products,adf_run_20260609_020000,2026-06-09 02:15:00,Brand contains invalid characters,1560
+219,products,adf_run_20260609_020000,2026-06-09 02:00:00,Brand contains invalid characters,1560
+220,products,adf_run_20260609_020000,2026-06-09 02:03:00,Brand contains invalid characters,1560
+221,products,adf_run_20260609_020000,2026-06-09 02:29:00,Brand contains invalid characters,1560
+222,products,adf_run_20260609_020000,2026-06-09 02:11:00,Brand contains invalid characters,1560
+223,products,adf_run_20260609_020000,2026-06-09 02:28:00,Brand contains invalid characters,1560
+224,products,adf_run_20260609_020000,2026-06-09 02:26:00,Brand contains invalid characters,1560
+225,products,adf_run_20260609_020000,2026-06-09 02:25:00,Brand contains invalid characters,1560
+226,products,adf_run_20260609_020000,2026-06-09 02:09:00,Category out of range,989
+227,products,adf_run_20260609_020000,2026-06-09 02:07:00,Category out of range,989
+228,products,adf_run_20260609_020000,2026-06-09 02:01:00,Category out of range,989
+229,products,adf_run_20260609_020000,2026-06-09 02:07:00,Category out of range,989
+230,products,adf_run_20260609_020000,2026-06-09 02:28:00,Category out of range,989
+231,products,adf_run_20260609_020000,2026-06-09 02:18:00,Category out of range,989
+232,products,adf_run_20260609_020000,2026-06-09 02:30:00,Category out of range,989
+233,products,adf_run_20260609_020000,2026-06-09 02:02:00,Category out of range,989
+234,products,adf_run_20260609_020000,2026-06-09 02:02:00,Category out of range,989
+235,products,adf_run_20260609_020000,2026-06-09 02:23:00,Category out of range,989
+236,products,adf_run_20260609_020000,2026-06-09 02:15:00,Category out of range,989
+237,products,adf_run_20260609_020000,2026-06-09 02:26:00,Category out of range,989
+238,products,adf_run_20260609_020000,2026-06-09 02:02:00,Category out of range,989
+239,products,adf_run_20260609_020000,2026-06-09 02:24:00,Category out of range,989
+240,products,adf_run_20260609_020000,2026-06-09 02:17:00,Category out of range,989
+241,products,adf_run_20260609_020000,2026-06-09 02:24:00,Category out of range,989
+242,products,adf_run_20260609_020000,2026-06-09 02:04:00,Category out of range,989
+243,products,adf_run_20260609_020000,2026-06-09 02:04:00,Category out of range,989
+244,products,adf_run_20260609_020000,2026-06-09 02:21:00,Category out of range,989
+245,products,adf_run_20260609_020000,2026-06-09 02:15:00,Category out of range,989
+246,products,adf_run_20260609_020000,2026-06-09 02:30:00,Category out of range,989
+247,products,adf_run_20260609_020000,2026-06-09 02:17:00,Category out of range,989
+248,products,adf_run_20260609_020000,2026-06-09 02:05:00,Category out of range,989
+249,products,adf_run_20260609_020000,2026-06-09 02:08:00,Category out of range,989
+250,products,adf_run_20260609_020000,2026-06-09 02:16:00,Category out of range,989
+251,customers,adf_run_20260609_020000,2026-06-09 02:27:00,Email invalid email format,2410
+252,customers,adf_run_20260609_020000,2026-06-09 02:19:00,Email invalid email format,2410
+253,customers,adf_run_20260609_020000,2026-06-09 02:13:00,Email invalid email format,2410
+254,customers,adf_run_20260609_020000,2026-06-09 02:30:00,Email invalid email format,2410
+255,customers,adf_run_20260609_020000,2026-06-09 02:06:00,Email invalid email format,2410
+256,customers,adf_run_20260609_020000,2026-06-09 02:29:00,Email invalid email format,2410
+257,customers,adf_run_20260609_020000,2026-06-09 02:17:00,Email invalid email format,2410
+258,customers,adf_run_20260609_020000,2026-06-09 02:24:00,Email invalid email format,2410
+259,customers,adf_run_20260609_020000,2026-06-09 02:23:00,Email invalid email format,2410
+260,customers,adf_run_20260609_020000,2026-06-09 02:22:00,Email invalid email format,2410
+261,customers,adf_run_20260609_020000,2026-06-09 02:06:00,Email invalid email format,2410
+262,customers,adf_run_20260609_020000,2026-06-09 02:22:00,Email invalid email format,2410
+263,customers,adf_run_20260609_020000,2026-06-09 02:09:00,Email invalid email format,2410
+264,customers,adf_run_20260609_020000,2026-06-09 02:12:00,Email invalid email format,2410
+265,customers,adf_run_20260609_020000,2026-06-09 02:21:00,Email invalid email format,2410
+266,customers,adf_run_20260609_020000,2026-06-09 02:20:00,Email invalid email format,2410
+267,customers,adf_run_20260609_020000,2026-06-09 02:11:00,Email invalid email format,2410
+268,customers,adf_run_20260609_020000,2026-06-09 02:14:00,Email invalid email format,2410
+269,customers,adf_run_20260609_020000,2026-06-09 02:28:00,Email invalid email format,2410
+270,customers,adf_run_20260609_020000,2026-06-09 02:16:00,Email invalid email format,2410
+271,customers,adf_run_20260609_020000,2026-06-09 02:14:00,Email invalid email format,2410
+272,customers,adf_run_20260609_020000,2026-06-09 02:03:00,Email invalid email format,2410
+273,customers,adf_run_20260609_020000,2026-06-09 02:07:00,Email invalid email format,2410
+274,customers,adf_run_20260609_020000,2026-06-09 02:07:00,Email invalid email format,2410
+275,customers,adf_run_20260609_020000,2026-06-09 02:02:00,Email invalid email format,2410
+276,customers,adf_run_20260609_020000,2026-06-09 02:10:00,Phone invalid phone — needs 10+ digits,1875
+277,customers,adf_run_20260609_020000,2026-06-09 02:00:00,Phone invalid phone — needs 10+ digits,1875
+278,customers,adf_run_20260609_020000,2026-06-09 02:18:00,Phone invalid phone — needs 10+ digits,1875
+279,customers,adf_run_20260609_020000,2026-06-09 02:17:00,Phone invalid phone — needs 10+ digits,1875
+280,customers,adf_run_20260609_020000,2026-06-09 02:07:00,Phone invalid phone — needs 10+ digits,1875
+281,customers,adf_run_20260609_020000,2026-06-09 02:18:00,Phone invalid phone — needs 10+ digits,1875
+282,customers,adf_run_20260609_020000,2026-06-09 02:07:00,Phone invalid phone — needs 10+ digits,1875
+283,customers,adf_run_20260609_020000,2026-06-09 02:00:00,Phone invalid phone — needs 10+ digits,1875
+284,customers,adf_run_20260609_020000,2026-06-09 02:02:00,Phone invalid phone — needs 10+ digits,1875
+285,customers,adf_run_20260609_020000,2026-06-09 02:22:00,Phone invalid phone — needs 10+ digits,1875
+286,customers,adf_run_20260609_020000,2026-06-09 02:20:00,Phone invalid phone — needs 10+ digits,1875
+287,customers,adf_run_20260609_020000,2026-06-09 02:01:00,Phone invalid phone — needs 10+ digits,1875
+288,customers,adf_run_20260609_020000,2026-06-09 02:07:00,Phone invalid phone — needs 10+ digits,1875
+289,customers,adf_run_20260609_020000,2026-06-09 02:02:00,Phone invalid phone — needs 10+ digits,1875
+290,customers,adf_run_20260609_020000,2026-06-09 02:28:00,Phone invalid phone — needs 10+ digits,1875
+291,customers,adf_run_20260609_020000,2026-06-09 02:01:00,Phone invalid phone — needs 10+ digits,1875
+292,customers,adf_run_20260609_020000,2026-06-09 02:27:00,Phone invalid phone — needs 10+ digits,1875
+293,customers,adf_run_20260609_020000,2026-06-09 02:10:00,Phone invalid phone — needs 10+ digits,1875
+294,customers,adf_run_20260609_020000,2026-06-09 02:02:00,Phone invalid phone — needs 10+ digits,1875
+295,customers,adf_run_20260609_020000,2026-06-09 02:16:00,Phone invalid phone — needs 10+ digits,1875
+296,customers,adf_run_20260609_020000,2026-06-09 02:07:00,Phone invalid phone — needs 10+ digits,1875
+297,customers,adf_run_20260609_020000,2026-06-09 02:08:00,Phone invalid phone — needs 10+ digits,1875
+298,customers,adf_run_20260609_020000,2026-06-09 02:21:00,Phone invalid phone — needs 10+ digits,1875
+299,customers,adf_run_20260609_020000,2026-06-09 02:15:00,Phone invalid phone — needs 10+ digits,1875
+300,customers,adf_run_20260609_020000,2026-06-09 02:06:00,Phone invalid phone — needs 10+ digits,1875
+301,customers,adf_run_20260609_020000,2026-06-09 02:17:00,State must contain only alphabets,980
+302,customers,adf_run_20260609_020000,2026-06-09 02:04:00,State must contain only alphabets,980
+303,customers,adf_run_20260609_020000,2026-06-09 02:23:00,State must contain only alphabets,980
+304,customers,adf_run_20260609_020000,2026-06-09 02:29:00,State must contain only alphabets,980
+305,customers,adf_run_20260609_020000,2026-06-09 02:28:00,State must contain only alphabets,980
+306,customers,adf_run_20260609_020000,2026-06-09 02:18:00,State must contain only alphabets,980
+307,customers,adf_run_20260609_020000,2026-06-09 02:18:00,State must contain only alphabets,980
+308,customers,adf_run_20260609_020000,2026-06-09 02:15:00,State must contain only alphabets,980
+309,customers,adf_run_20260609_020000,2026-06-09 02:07:00,State must contain only alphabets,980
+310,customers,adf_run_20260609_020000,2026-06-09 02:25:00,State must contain only alphabets,980
+311,customers,adf_run_20260609_020000,2026-06-09 02:15:00,State must contain only alphabets,980
+312,customers,adf_run_20260609_020000,2026-06-09 02:25:00,State must contain only alphabets,980
+313,customers,adf_run_20260609_020000,2026-06-09 02:13:00,State must contain only alphabets,980
+314,customers,adf_run_20260609_020000,2026-06-09 02:06:00,State must contain only alphabets,980
+315,customers,adf_run_20260609_020000,2026-06-09 02:03:00,State must contain only alphabets,980
+316,customers,adf_run_20260609_020000,2026-06-09 02:03:00,State must contain only alphabets,980
+317,customers,adf_run_20260609_020000,2026-06-09 02:21:00,State must contain only alphabets,980
+318,customers,adf_run_20260609_020000,2026-06-09 02:13:00,State must contain only alphabets,980
+319,customers,adf_run_20260609_020000,2026-06-09 02:11:00,State must contain only alphabets,980
+320,customers,adf_run_20260609_020000,2026-06-09 02:13:00,State must contain only alphabets,980
+321,customers,adf_run_20260609_020000,2026-06-09 02:13:00,State must contain only alphabets,980
+322,customers,adf_run_20260609_020000,2026-06-09 02:14:00,State must contain only alphabets,980
+323,customers,adf_run_20260609_020000,2026-06-09 02:27:00,State must contain only alphabets,980
+324,customers,adf_run_20260609_020000,2026-06-09 02:23:00,State must contain only alphabets,980
+325,customers,adf_run_20260609_020000,2026-06-09 02:01:00,State must contain only alphabets,980
+326,customers,adf_run_20260609_020000,2026-06-09 02:21:00,NULL LastUpdated,699
+327,customers,adf_run_20260609_020000,2026-06-09 02:20:00,NULL LastUpdated,699
+328,customers,adf_run_20260609_020000,2026-06-09 02:20:00,NULL LastUpdated,699
+329,customers,adf_run_20260609_020000,2026-06-09 02:03:00,NULL LastUpdated,699
+330,customers,adf_run_20260609_020000,2026-06-09 02:01:00,NULL LastUpdated,699
+331,customers,adf_run_20260609_020000,2026-06-09 02:12:00,NULL LastUpdated,699
+332,customers,adf_run_20260609_020000,2026-06-09 02:23:00,NULL LastUpdated,699
+333,customers,adf_run_20260609_020000,2026-06-09 02:10:00,NULL LastUpdated,699
+334,customers,adf_run_20260609_020000,2026-06-09 02:25:00,NULL LastUpdated,699
+335,customers,adf_run_20260609_020000,2026-06-09 02:27:00,NULL LastUpdated,699
+336,customers,adf_run_20260609_020000,2026-06-09 02:03:00,NULL LastUpdated,699
+337,customers,adf_run_20260609_020000,2026-06-09 02:07:00,NULL LastUpdated,699
+338,customers,adf_run_20260609_020000,2026-06-09 02:06:00,NULL LastUpdated,699
+339,customers,adf_run_20260609_020000,2026-06-09 02:06:00,NULL LastUpdated,699
+340,customers,adf_run_20260609_020000,2026-06-09 02:17:00,NULL LastUpdated,699
+341,customers,adf_run_20260609_020000,2026-06-09 02:14:00,NULL LastUpdated,699
+342,customers,adf_run_20260609_020000,2026-06-09 02:04:00,NULL LastUpdated,699
+343,customers,adf_run_20260609_020000,2026-06-09 02:13:00,NULL LastUpdated,699
+344,customers,adf_run_20260609_020000,2026-06-09 02:05:00,NULL LastUpdated,699
+345,customers,adf_run_20260609_020000,2026-06-09 02:08:00,NULL LastUpdated,699
+346,customers,adf_run_20260609_020000,2026-06-09 02:14:00,NULL LastUpdated,699
+347,customers,adf_run_20260609_020000,2026-06-09 02:07:00,NULL LastUpdated,699
+348,customers,adf_run_20260609_020000,2026-06-09 02:27:00,NULL LastUpdated,699
+349,customers,adf_run_20260609_020000,2026-06-09 02:29:00,NULL LastUpdated,699
+350,customers,adf_run_20260609_020000,2026-06-09 02:02:00,NULL LastUpdated,699

@@ -1,0 +1,16 @@
+customer_id,first_name,last_name,state,version,is_current,scd_start_date,scd_end_date
+1001,Vikram,Iyer,Tamil Nadu,1,True,2026-06-09,
+1002,Aditi,Iyer,Karnataka,1,True,2026-06-09,
+1003,Priya,Gupta,Delhi,1,True,2026-06-09,
+1004,Vikram,Rao,Delhi,1,True,2026-06-09,
+1005,Aditi,Menon,Delhi,1,True,2026-06-09,
+1006,Aditi,Gupta,Maharashtra,1,True,2026-06-09,
+1007,Vikram,Nair,Tamil Nadu,1,False,2026-06-09,2026-06-15
+1007,Vikram,Nair,Karnataka,2,True,2026-06-16,
+1008,Divya,Krishnan,Delhi,1,False,2026-06-09,2026-06-11
+1008,Divya,Krishnan,Maharashtra,2,False,2026-06-12,2026-06-20
+1008,Divya,Krishnan,Delhi,3,True,2026-06-21,
+1009,Priya,Rao,Kerala,1,False,2026-06-09,2026-06-18
+1009,Priya,Rao,Telangana,2,True,2026-06-19,
+1010,Sneha,Rao,Karnataka,1,False,2026-06-09,2026-06-13
+1010,Sneha,Rao,Tamil Nadu,2,True,2026-06-14,
